@@ -1,0 +1,29 @@
+/* ----------------------------------------------------------------
+ * CSS custom properties for this template.
+ *
+ * Replace these values when forking — your tenant's branding lives
+ * here. Color tokens, font stacks, spacing scale, all customizable.
+ * ---------------------------------------------------------------- */
+
+:root {
+  /* Brand colors */
+  --color-bg: #ffffff;
+  --color-text: #1a1a1a;
+  --color-text-muted: #6b7280;
+  --color-accent: #3b82f6;
+  --color-border: #e5e7eb;
+
+  /* Typography */
+  --font-heading: 'Georgia', serif;
+  --font-body: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  /* Spacing */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2rem;
+  --space-xl: 4rem;
+
+  /* Layout */
+  --max-content-width: 1200px;
+}

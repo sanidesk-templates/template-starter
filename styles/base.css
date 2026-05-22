@@ -1,0 +1,42 @@
+/* ----------------------------------------------------------------
+ * Base styles, scoped to .starter-root.
+ *
+ * IMPORTANT: All template selectors should nest under a root class
+ * matching your template slug (e.g. `.medusabar-root .hero`). The
+ * platform renders multiple templates in one Nuxt build (apps/sites),
+ * so unscoped global styles can collide between templates.
+ *
+ * Replace `.starter-root` with `.<your-slug>-root` everywhere when
+ * forking. The slug also needs to be updated in lib/asset.ts.
+ * ---------------------------------------------------------------- */
+
+.starter-root {
+  font-family: var(--font-body);
+  color: var(--color-text);
+  background: var(--color-bg);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+.starter-root h1,
+.starter-root h2,
+.starter-root h3 {
+  font-family: var(--font-heading);
+  line-height: 1.2;
+  margin: 0;
+}
+
+.starter-root a {
+  color: var(--color-accent);
+  text-decoration: none;
+}
+
+.starter-root a:hover {
+  text-decoration: underline;
+}
+
+.starter-root .container {
+  max-width: var(--max-content-width);
+  margin: 0 auto;
+  padding: var(--space-md);
+}
